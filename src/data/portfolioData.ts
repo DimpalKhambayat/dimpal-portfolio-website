@@ -32,6 +32,8 @@ export interface CertificateItem {
   imageAlt: string;
 }
 
+const BASE_URL = import.meta.env.BASE_URL;
+
 export const STUDENT_PROFILE = {
   name: 'Dimpal Khambayat',
   fullName: 'Dimpal Vinod Khambayat',
@@ -44,8 +46,8 @@ export const STUDENT_PROFILE = {
   instagramUrl: 'https://www.instagram.com/dimpal_creative_verse?gwpx=MzNneHFyZ2hlMW14',
   githubHandle: 'DimpalKhambayat',
   githubUrl: 'https://github.com/DimpalKhambayat',
-  photoUrl: '/assets/aistudio/file_00000000d3a081fabe39873ad8f033b1_5199e408.png',
-  heroBgUrl: '/src/assets/images/hero_ce_tech_bg_1797606365363.jpg',
+  photoUrl: `${BASE_URL}assets/aistudio/file_00000000d3a081fabe39873ad8f033b1_5199e408.png`,
+  heroBgUrl: `${BASE_URL}src/assets/images/hero_ce_tech_bg_1797606365363.jpg`,
 };
 
 export const SKILLS_LIST: SkillItem[] = [
@@ -142,7 +144,7 @@ export const PROJECTS_LIST: ProjectItem[] = [
     title: 'HERGUARD – Women Safety App Concept',
     subtitle: 'Mobile Safety Concept · Emergency Alerts & Location Sharing',
     category: 'Safety & UI Concept',
-    image: '/src/assets/images/project_herguard_concept_1797606367231.jpg',
+    image: `${BASE_URL}src/assets/images/project_herguard_concept_1797606367231.jpg`,
     imageAlt: 'HERGUARD women safety mobile app concept showing SOS alert and live location interface',
     summary:
       'A human-centered safety app concept focused on rapid emergency alerts, real-time location sharing with trusted contacts, and clear high-contrast SOS actions during urgent situations.',
@@ -159,7 +161,7 @@ export const PROJECTS_LIST: ProjectItem[] = [
     title: 'GUI Application',
     subtitle: 'Desktop Interface · Menus, Dialogs & Widgets Combined',
     category: 'Software Interface Project',
-    image: '/src/assets/images/project_gui_application_1797606365451.jpg',
+    image: `${BASE_URL}src/assets/images/project_gui_application_1797606365451.jpg`,
     imageAlt: 'Desktop GUI application workspace illustrating structured menus, dialog boxes, and interactive widgets',
     summary:
       'An integrated graphical user interface project combining structured menu bars, interactive dialog panels, and input widgets into a single cohesive desktop application experience.',
@@ -176,7 +178,7 @@ export const PROJECTS_LIST: ProjectItem[] = [
     title: 'Scratch Game',
     subtitle: 'Space-Themed Interactive Game · Event & Motion Logic',
     category: 'Game Logic Project',
-    image: '/src/assets/images/project_scratch_space_game_1797606366974.jpg',
+    image: `${BASE_URL}src/assets/images/project_scratch_space_game_1797606366974.jpg`,
     imageAlt: 'Space-themed 2D Scratch arcade game illustration with a starship, asteroids, and cosmic stars',
     summary:
       'A small space-themed game project built in Scratch to explore visual programming, sprite movement, collision detection, scoring loops, and playful cosmic visual design.',
@@ -199,7 +201,7 @@ export const CERTIFICATES_LIST: CertificateItem[] = [
     date: '01 Oct 2026',
     certificateNo: '000602',
     verifyDomain: 'https://www.pw.live/earners',
-    image: '/assets/aistudio/SAVE_20261218_200746_1ced4fa4.jpg',
+    image: `${BASE_URL}assets/aistudio/SAVE_20261218_200746_1ced4fa4.jpg`,
     imageAlt: 'Certificate for Mobile Graphic Designing awarded to Dimpal Vinod Khambayat by Physics Wallah and NSDC',
   },
   {
@@ -210,7 +212,7 @@ export const CERTIFICATES_LIST: CertificateItem[] = [
     date: '01 Oct 2026',
     certificateNo: '000603',
     verifyDomain: 'https://www.pw.live/earners',
-    image: '/assets/aistudio/SAVE_20261218_200758_6effb26a.jpg',
+    image: `${BASE_URL}assets/aistudio/SAVE_20261218_200758_6effb26a.jpg`,
     imageAlt: 'Certificate for AI & ChatGPT awarded to Dimpal Vinod Khambayat by Physics Wallah and NSDC',
   },
   {
@@ -221,7 +223,7 @@ export const CERTIFICATES_LIST: CertificateItem[] = [
     date: '01 Oct 2026',
     certificateNo: '000604',
     verifyDomain: 'https://www.pw.live/earners',
-    image: '/assets/aistudio/SAVE_20261218_200804_2f63abca.jpg',
+    image: `${BASE_URL}assets/aistudio/SAVE_20261218_200804_2f63abca.jpg`,
     imageAlt: 'Certificate for Mobile Video Editing awarded to Dimpal Vinod Khambayat by Physics Wallah and NSDC',
   },
   {
@@ -232,7 +234,7 @@ export const CERTIFICATES_LIST: CertificateItem[] = [
     date: '01 Oct 2026',
     certificateNo: '000605',
     verifyDomain: 'https://www.pw.live/earners',
-    image: '/assets/aistudio/SAVE_20261218_200752_3e1a04da.jpg',
+    image: `${BASE_URL}assets/aistudio/SAVE_20261218_200752_3e1a04da.jpg`,
     imageAlt: 'Certificate for YouTube Content Creation awarded to Dimpal Vinod Khambayat by Physics Wallah and NSDC',
   },
   {
@@ -243,7 +245,7 @@ export const CERTIFICATES_LIST: CertificateItem[] = [
     date: '01 Oct 2026',
     certificateNo: '002B62',
     verifyDomain: 'https://www.pw.live/earners',
-    image: '/assets/aistudio/file_0000000008288211b6b4a99fb527a6cb_01cea0a0.png',
+    image: `${BASE_URL}assets/aistudio/file_0000000008288211b6b4a99fb527a6cb_01cea0a0.png`,
     imageAlt: 'Certificate for Instagram & Social Media awarded to Dimpal Vinod Khambayat by Physics Wallah and NSDC',
   },
 ];
